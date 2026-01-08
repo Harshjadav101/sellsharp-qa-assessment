@@ -1,0 +1,1 @@
+# sellsharp-qa-assessment
